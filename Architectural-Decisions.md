@@ -1,12 +1,12 @@
-#Architectural Decision 01 - Programming Language 
+# Architectural Decision 01 - Programming Language 
 
-##Decision Accepted or Rejected
+## Decision Accepted or Rejected
 
 Option under discussion: Use JavaScript for both frontend and backend.
 
-### ✅ Pros  
+### 👍 : Pros  
 
-### ❌ Cons
+### 👎 : Cons
 
-### 🔄 Alternatives
+###  Alternatives
 
