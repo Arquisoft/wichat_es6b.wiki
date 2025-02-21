@@ -9,6 +9,7 @@ Below is a list of meeting minutes organized by date:
 - [Acta-1:-31-01-2025](https://github.com/Arquisoft/wichat_es6b/wiki/Acta-1:-31-01-2025)
 - [Acta-2:-07-02-2025](https://github.com/Arquisoft/wichat_es6b/wiki/Acta-2:-07-02-2025)
 - [Acta3:-14-02-2025](https://github.com/Arquisoft/wichat_es6b/wiki/Acta3:-14-02-2025)
+- [Acta4:-21-02-2025](https://github.com/Arquisoft/wichat_es6b/wiki/Acta-4:-21-02-2025)
 
 All the architectural decisions are described at [this page](https://github.com/Arquisoft/wichat_es6b/wiki/Architectural-Decisions).
 
