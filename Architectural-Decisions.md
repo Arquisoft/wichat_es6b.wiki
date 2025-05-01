@@ -39,15 +39,20 @@
 
 # Architectural Decision 02 - Architecure
 
-**Option under discussion:** Use a microservices architecture.
+**Option under discussion:** Use a services architecture.
 
 ## ✅ Pros:  
-
+* Independent Scalability: Each service can be scaled individually according to the load it receives
+* Parallel Development: We can work on separate services simultaneously without interference
+* Fault Tolerance: If a service fails, it doesn’t necessarily affect the entire application
 
 ## ❌ Cons:
+* Testing Difficulty: End-to-end testing becomes more complex, as you need to simulate or run multiple services to validate full workflows.
+* Management Complexity: Coordinating multiple services requires additional tools and expertise.
 
-
-## 🔄 Alternatives:
+## 🔄 Alternatives: 
+* Monolithic Architecture: The whole application is built and deployed as a single unit but as the app grows, it becomes difficult to maintain and scale.
+* Modular Monolith: A single application structured into well-organized internal modules, but it still deploys as one piece,so a failure in one part can affect the entire system.
 
 
 **Status:  Approved ✅** 
@@ -135,16 +140,18 @@
 
 # Architectural Decision 07 - LLM Model
 
-**Option under discussion:** Use **** as LLM model.
+**Option under discussion:** Use Gemini as LLM model.
 
 ## ✅ Pros:  
-
+* Fast Response Generation: Gemini can generate clues in seconds, speeding up content delivery without delays, enhancing user experience.
+* High Accuracy in Suggestions: With its advanced natural language processing, Gemini provides highly accurate and relevant clues tailored to what the user needs.
 
 ## ❌ Cons:
-
+* Accuracy of Information: Like other AI models, Gemini can generate incorrect answers, in our case the clues.
+* Dependency on Google Ecosystem: Integration with Google tools can create dependency on their ecosystem.
 
 ## 🔄 Alternatives:
-
+* Empathy: We decided not to use it because it gave as a lot of problems.
 
 **Status:  Approved ✅** 
 
